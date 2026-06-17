@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Changer</title>
+</head>
+<body>
+
+    <h1>Color Changer Project</h1>
+
+    <p>
+        Click the button below to change the background color randomly.
+    </p>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+
+            let colors = ["red", "blue", "green", "yellow", "pink"];
+
+            let random = Math.floor(Math.random() * colors.length);
+
+            document.body.style.backgroundColor = colors[random];
+        }
+    </script>
+
+</body>
+</html>
